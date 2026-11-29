@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuşla is now Kibo</title>
+<link rel="canonical" href="https://kadirbxs.github.io/kibo/">
+<script>
+// Eski /tusla/... yolunu /kibo/... yoluna taşır (sorgu ve hash korunur). Eski kök TR idi → /kibo/tr/.
+(function () {
+  var p = location.pathname.replace(/^\/tusla(\/|$)/, '/');
+  if (p === '/' ) p = '/tr/';
+  else if (!/^\/(en|tr)(\/|$)/.test(p)) p = '/tr' + p;
+  p = p.replace(/^\/en(\/|$)/, '/');
+  location.replace('/kibo' + p + location.search + location.hash);
+})();
+</script>
+</head>
+<body style="font-family:system-ui;background:#202227;color:#e8e2d4;display:grid;place-items:center;min-height:100vh;margin:0">
+<p>Tuşla is now <a style="color:#e2b44b" href="https://kadirbxs.github.io/kibo/">Kibo</a>.</p>
+</body>
+</html>
